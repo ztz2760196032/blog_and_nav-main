@@ -1,0 +1,22 @@
+[
+  {
+    "id": "hello-world",
+    "title": "写给未来的自己",
+    "date": "2025-11-26",
+    "author": "smalljoe",
+    "summary": "个人站点搭建完成后的第一篇记录。",
+    "tags": ["随笔", "生活记录"],       
+    "cover": "/data/blog/covers/hello-world.jpg",
+    "md": "/data/blog/posts/hello-world.md"
+  },
+  {
+    "id": "vue3-nginx-deploy",
+    "title": "用 Vue3 + Nginx 搭建个人静态站",
+    "date": "2025-11-20",
+    "author": "smalljoe",
+    "summary": "从零开始把 Vue3 静态站部署到服务器的全过程记录。",
+    "tags": "Vue3, Nginx, 部署",
+    "cover": "/data/blog/covers/vue3-nginx-deploy.png",
+    "md": "/data/blog/posts/vue3-nginx-deploy.md"
+  }
+]

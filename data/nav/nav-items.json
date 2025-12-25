@@ -1,0 +1,18 @@
+[
+  {
+    "id": "mi",
+    "title": "小米官网",
+    "category": "电商 / 硬件",
+    "desc": "小米手机 / 电脑 / 生态链官网。",
+    "url": "https://www.mi.com",
+    "image": "/data/nav/images/mi.png"
+  },
+  {
+    "id": "github",
+    "title": "GitHub",
+    "category": "开发 / 代码托管",
+    "desc": "全球最大开源代码托管平台。",
+    "url": "https://github.com",
+    "image": "/data/nav/images/github.png"
+  }
+]
